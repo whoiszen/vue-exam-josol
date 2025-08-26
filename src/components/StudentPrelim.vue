@@ -13,6 +13,7 @@
       >
         {{ stud.name }} : {{ stud.score }}
       </li>
+      <h3>Top: {{ topStudents }}</h3>
     </ul>
   </div>
 </template>

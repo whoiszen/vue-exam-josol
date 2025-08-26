@@ -2,7 +2,7 @@
   <div>
     <h1>Hello from Greeting Component</h1>
 
-    <h3>Hello, {{ capitalize(props.username) }}</h3>
+    <h3>Hello, {{ capitalizeUser }}</h3>
   </div>
 </template>
 <script setup>
@@ -14,4 +14,5 @@ const props = defineProps({
     default: 'User',
   },
 })
+const capitalizeUser = capitalize(props.username)
 </script>

@@ -55,7 +55,7 @@ const products = [
 <template>
   <div>
     <StudentPrelim />
-    <GreetingPrelim />
+    <GreetingPrelim :username="'aj'" />
   </div>
 </template>
 <script setup>
